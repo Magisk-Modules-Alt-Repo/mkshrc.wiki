@@ -24,10 +24,10 @@ if curl -X GET --fail -L -o "$tarball_tmp" "$url"; then
     rm -rf "$temp"
     rm $tarball_tmp*
   else
-    abort "> $temp was not found!"
+    abort 404 "> $temp was not found!"
   fi
 else
-  abort "> Failed to download $url."
+  abort 500 "> Failed to download $url."
 fi
 
 unset tarball_tmp temp url version
