@@ -15,7 +15,7 @@ tar -xvf curl-7.87.0.tar.gz && cd curl-7.87.0
 Run this command
 
 ```shell
-./configure --host aarch64-linux-android --with-pic --disable-shared --without-ssl --prefix=$PREFIX/local
+./configure --host aarch64-linux-android --with-pic --disable-shared --without-ssl --prefix=$PREFIX
 ```
 
 Adjustments to the features and protocols
