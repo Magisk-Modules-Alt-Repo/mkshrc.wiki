@@ -21,7 +21,7 @@ Run this command
 Adjustments to the features and protocols
 ```plain
   Host setup:       aarch64-unknown-linux-android
-  Install prefix:   /data/chuser/<USER>/usr/local
+  Install prefix:   /data/chuser/<USER>/usr
   Compiler:         aarch64-linux-android-gcc
    CFLAGS:          -pie -Werror-implicit-function-declaration -O2 -Wno-system-headers
    CPPFLAGS:
